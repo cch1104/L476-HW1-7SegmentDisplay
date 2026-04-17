@@ -38,7 +38,6 @@ uint16_t LEDS[]={0x003F,  //0
 				 0X005E,  //d
 				 0x007B,  //e
 				 0x0071}; //F
-#include <stdlib.h>
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
